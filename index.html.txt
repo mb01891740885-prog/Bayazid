@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Poultry Farm Hisab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐔 Poultry Farm Daily Hisab</h1>
+
+<div class="box">
+  <h3>মুরগির হিসাব</h3>
+  মোট মুরগি: <input type="number" id="totalChicken"><br><br>
+  আজ মারা গেছে: <input type="number" id="deadChicken"><br><br>
+  <button onclick="saveChicken()">Save</button>
+</div>
+
+<div class="box">
+  <h3>খাবারের খরচ</h3>
+  খাবার (কেজি): <input type="number" id="feedKg"><br><br>
+  দাম (৳): <input type="number" id="feedCost"><br><br>
+  <button onclick="saveFeed()">Save</button>
+
+</div>
+
+<div class="box">
+  <h3>আয়</h3>
+  বিক্রির টাকা (৳): <input type="number" id="income"><br><br>
+  <button onclick="saveIncome()">Save</button>
+</div>
+
+<h2 id="result"></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
